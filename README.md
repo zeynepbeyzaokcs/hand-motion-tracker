@@ -29,7 +29,7 @@ Prizma eklerken parmakların açıklığı boyutu, bileğin eğimi ise açıyı 
 ## Kurulum
 
 ```bash
-git clone [https://github.com/](https://github.com/)<kullanici-adin>/hand-motion-tracker.git
+git clone [https://github.com/zeynepbeyzaokcs/hand-motion-tracker.git](https://github.com/zeynepbeyzaokcs/hand-motion-tracker.git)
 cd hand-motion-tracker
 python -m venv venv
 venv\Scripts\activate
